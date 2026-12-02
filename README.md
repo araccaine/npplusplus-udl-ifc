@@ -14,26 +14,28 @@ The official guide for using UDL can be found at [npp-user-manual.org](https://n
 
 ## Examples
 
-### Office building from Karlsruhe Institute of Technology (KIT)
-Download `.ifc` file: [KIT IFC Examples from IfcWiki](https://www.ifcwiki.org/index.php?title=KIT_IFC_Examples)
-
+### Example 1: Office building
 Syntax highlighting in `np++`:
-![Screenshot np++ KIT](KITexampleOffice.png)
 
-Just as reference: this is how this building looks in a CAD programm:  
-![Office Buidling KIT](https://www.ifcwiki.org/images/e/e1/Download-Buerogebaeude.png)
+<img height="220" alt="Screenshot np++ KIT" src="KITexampleOffice.png" />
 
-### Spatial structure from building smart
-Download `.ifc` file: [Spatial Strcture 3](https://github.com/buildingSMART/Sample-Test-Files/tree/master/IFC%204.3/SpatialStructure_3)[^2]
+Just as reference: this is how this building looks in a CAD programm:
 
+<img height="220" alt="Office Buidling KIT" src="https://www.ifcwiki.org/images/e/e1/Download-Buerogebaeude.png" />
+
+`.ifc` file: [KIT IFC Examples from IfcWiki](https://www.ifcwiki.org/index.php?title=KIT_IFC_Examples) from Karlsruhe Institute of Technology (KIT)
+
+### Example 2: Spatial Structure
+Syntax highlighting in `np++`:
+
+<img height="220" alt="Screenshot np++ IFC" src="IFCexampleSpacialStructure-new.png" />
+
+`.ifc` file: [Spatial Structure 3](https://github.com/buildingSMART/Sample-Test-Files/tree/master/IFC%204.3/SpatialStructure_3)[^2] from BuildingSMART
 [^2]: Unfortunately this file is not available anymore
-
-Syntax highlighting in `np++`:
-![Screenshot np++ IFC](IFCexampleSpacialStructure-new.png)
 
 ## Known issues
 - Square brackets inside quotation marks are highlighted as delimiter but should be just text instead (see line 3 in KIT example screenshot)
-- Most `.ifc` files are quite large. Files with more than ~ 10 Megabyte make np++ really slow with syntax highlighting. If you want to load larger files maybe disable syntax highlighting for `.ifc` first or rename the file before opening it.
+- Most `.ifc` files are quite large. Files with more than a few Megabyte may make `np++` really slow with syntax highlighting. If you want to load larger files consider disabling syntax highlighting for `.ifc` first or rename the file before opening it.
 
 ## Additional Information
 The Industry Foundation Classes or short [IFC](https://technical.buildingsmart.org/standards/ifc/) is a data model intended to describe architectural, building and construction industry data. One way to exchange these data models is the [STEP Physical File format for IFC](http://www.steptools.com/stds/ifc/) which is a structured text file. It is defined by [ISO 10303-21:2016](https://www.iso.org/standard/63141.html) which is unfortunately non-free.
